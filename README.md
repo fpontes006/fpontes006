@@ -20,6 +20,7 @@ Transformo dados em decisão: análise exploratória, dashboards, automação de
 - [RPA com Selenium](https://github.com/fpontes006/RPA) — robô que lê planilha e preenche formulários web automaticamente
 - [Dashboard de pedidos](https://github.com/fpontes006/Dash) — dashboard interativo em Streamlit sobre base de pedidos
 - [Análise esportiva](https://github.com/fpontes006/Analise_Esportiva) — coleta e visualização de dados esportivos com Pandas e Plotly
+- [Estudos de análise de dados](https://github.com/fpontes006/AnaliseDeDadosEbac) — MongoDB, Pandas e visualização de dados (Matplotlib, Seaborn, Plotly e Folium) consolidados num repo só
 
 ## Stack
 
